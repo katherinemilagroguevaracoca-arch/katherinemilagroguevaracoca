@@ -1,0 +1,2 @@
+# katherinemilagroguevaracoca
+examen parcial
